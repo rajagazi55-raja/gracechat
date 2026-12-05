@@ -6,6 +6,14 @@
     "orientation": "portrait",
     "android": {
       "package": "com.azharuddin.gracechat"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d918ac8b-4404-478f-9181-88c73545b1dc"
+      }
+    },
+    "plugins": [
+      "expo-asset"
+    ]
   }
 }
